@@ -3,6 +3,7 @@
 # Guides
 
 [Equipment Quality Ratings](https://github.com/gecko-8/gamewiki/wiki/equipment-quality-ratings)  
+[Stars](https://github.com/gecko-8/gamewiki/wiki/stars)
 
 # Information
 
