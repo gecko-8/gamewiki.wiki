@@ -7,3 +7,4 @@
 [Edtools](https://edtools.cc)  
 [Eddb](https://eddb.io)  
 [Inara](https://inara.cz)  
+[New Commander's Welcome Pack](https://imgur.com/a/i7KFV)  
