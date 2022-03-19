@@ -10,5 +10,5 @@ Open engineering display in your right-hand panel and then close it to return to
 
 # SRV
 
-Exit and launch into Elite Dangerous mode which will spawn you in space with your SRV in the bay
+Exit and launch into Elite Dangerous mode which will spawn you in space. Exit again and return to Horizons mode and your SRV will be in your SRV bay.
 
