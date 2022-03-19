@@ -3,6 +3,7 @@
 # Guides
 
 [Equipment Quality Ratings](https://github.com/gecko-8/gamewiki/wiki/equipment-quality-ratings)  
+[Discounted Shopping](https://github.com/gecko-8/gamewiki/wiki/discounted-shopping)
 [Stars](https://github.com/gecko-8/gamewiki/wiki/stars)
 
 # Information
