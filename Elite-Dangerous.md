@@ -2,9 +2,16 @@
 
 # Guides
 
+[Equipment Quality Ratings](https://github.com/gecko-8/gamewiki/equipment-quality-ratings)  
+
+# Information
+
+[New Commander's Welcome Pack](https://imgur.com/a/i7KFV)  
+[Wiki](https://elite-dangerous.fandom.com/wiki/Elite_Dangerous_Wiki)  
+
 # 3rd Party Tools
 
-[Edtools](https://edtools.cc)  
 [Eddb](https://eddb.io)  
+[Edtools](https://edtools.cc)  
+[Hud Editor](https://arkku.com/elite/hud_editor/)  
 [Inara](https://inara.cz)  
-[New Commander's Welcome Pack](https://imgur.com/a/i7KFV)  
