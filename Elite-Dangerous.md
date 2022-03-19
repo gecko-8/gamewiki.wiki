@@ -2,7 +2,7 @@
 
 # Guides
 
-[Equipment Quality Ratings](https://github.com/gecko-8/gamewiki/equipment-quality-ratings)  
+[Equipment Quality Ratings](https://github.com/gecko-8/gamewiki/wiki/equipment-quality-ratings)  
 
 # Information
 
