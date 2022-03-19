@@ -1,4 +1,4 @@
-[Up](https://github.com/gecko-8/gamewiki/wiki/Elite-Dangerous
+[Up](https://github.com/gecko-8/gamewiki/wiki/Elite-Dangerous)
 
 ## A
 The highest performing version, but also typically the most energy/power hungry, generally the 2nd heaviest. They're also fragile.
