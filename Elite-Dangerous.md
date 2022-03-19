@@ -4,6 +4,7 @@
 
 [Equipment Quality Ratings](https://github.com/gecko-8/gamewiki/wiki/equipment-quality-ratings)  
 [Discounted Shopping](https://github.com/gecko-8/gamewiki/wiki/discounted-shopping)  
+[Getting Unstuck](https://github.com/gecko-8/gamewiki/wiki/getting-unstuck)  
 [Module Priorities](https://github.com/gecko-8/gamewiki/wiki/module-priorities)  
 [Stars](https://github.com/gecko-8/gamewiki/wiki/stars)
 
