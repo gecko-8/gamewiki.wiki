@@ -15,7 +15,7 @@
 # 3rd Party Tools
 
 [Eddb](https://eddb.io)  
-[Edsm.net](https://www.edsm.net) Star Map  
+[Edsm.net](https://www.edsm.net) - Star Map  
 [Edtools](https://edtools.cc)  
 [Hud Editor](https://arkku.com/elite/hud_editor/)  
 [Inara](https://inara.cz)  
